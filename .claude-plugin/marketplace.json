@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "wblarsen-plugins",
+  "description": "Personal Claude Code plugins — smart commit workflow and Martin data systems architect skill",
+  "owner": {
+    "name": "wblarsen",
+    "url": "https://github.com/wblarsen"
+  },
+  "plugins": [
+    {
+      "name": "wyatt",
+      "description": "Smart commit command and Martin data systems architect skill",
+      "version": "1.0.0",
+      "author": {
+        "name": "wblarsen"
+      },
+      "source": "./plugins/wyatt",
+      "category": "productivity"
+    }
+  ]
+}
